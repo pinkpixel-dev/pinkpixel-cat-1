@@ -8,6 +8,12 @@ body {
     overflow: hidden; /* Prevent scrollbars */
 }
 
+.animation-container {
+  position: relative; /* Important for absolute positioning of children */
+  width: 300px; /* Adjust as needed */
+  height: 300px; /* Adjust as needed, should be tall enough for cat + text */
+}
+
 .cat-face {
     position: relative;
     width: 150px;
@@ -242,14 +248,14 @@ body {
 
 .text {
   position: absolute;
-  font-family: 'Gluton', cursive; /* Changed to Gluton font */
-  font-size: 96px; /* Larger text */
+  font-family: 'Gluton', sans-serif;
+  font-size: 96px;
   font-weight: bold;
   color: #f4c4d4;
-  bottom: 382px;
+  bottom: 43px; /* Fixed value, relative to .animation-container */
   left: 50%;
-  transform: translateX(-50%) scale(1.1); /* Slightly scaled up */
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Thicker text shadow */
+  transform: translateX(-50%) scale(1.1);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
   z-index: 2;
 }
 
