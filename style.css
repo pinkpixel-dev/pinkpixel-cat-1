@@ -1,0 +1,346 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5e8f0; /* Softer pink background */
+    overflow: hidden; /* Prevent scrollbars */
+}
+
+.cat-face {
+    position: relative;
+    width: 150px;
+    height: 130px;
+    background-color: #f8f8f8; /* Softer grey for the face */
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); /* Softer shadow */
+    animation: bob 3s infinite ease-in-out;
+    z-index: 1;
+}
+
+.ear {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 40px solid #f8f8f8; /* Bigger ears */
+}
+
+.left-ear {
+    top: -22px; /* Moved down slightly */
+    left: 15px;
+    transform-origin: 0% 100%;
+    animation: wiggleLeftEar 2s infinite;
+}
+
+.right-ear {
+    top: -22px; /* Moved down slightly */
+    right: 15px;
+    transform-origin: 100% 100%;
+    animation: wiggleRightEar 2s infinite;
+}
+
+.inner-ear {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 25px solid #f4c4d4; /* Softer pink inner ear */
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.eye {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #fff; /* White eyes */
+    border-radius: 50% 50% 40% 40%; /* Slightly more oval */
+    top: 40px;
+}
+
+.left-eye {
+    left: 30px;
+    animation: blink 4s infinite;
+}
+
+.right-eye {
+    right: 30px;
+    animation: blink 4s infinite;
+}
+
+.pupil {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: #333; /* Black pupils */
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.highlight {
+    position: absolute;
+    width: 6px; /* Larger highlight */
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.9); /* Brighter highlight */
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    animation: sparkle 2s infinite;
+}
+
+.nose {
+    position: absolute;
+    width: 15px;
+    height: 10px;
+    background-color: #f4c4d4; /* Softer pink nose */
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nose-shine {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    top: 2px;
+    left: 3px;
+}
+
+.mouth {
+    position: absolute;
+    width: 25px;
+    height: 15px;
+    border-bottom: 3px solid #f4c4d4; /* Softer pink mouth */
+    border-radius: 0 0 50% 50%;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: mouthMove 3s infinite; /* Refined animation */
+}
+
+.whisker {
+    position: absolute;
+    width: 25px;
+    height: 2px;
+    background-color: #b0b0b0; /* Softer grey whiskers */
+}
+
+.left-whisker1 {
+    top: 70px;
+    left: 5px;
+    transform: rotate(10deg) scaleX(-1);
+    transform-origin: 100% 50%;
+    animation: whiskerTwitch 4s infinite;
+}
+
+.left-whisker2 {
+    top: 80px;
+    left: 5px;
+    transform: scaleX(-1);
+    transform-origin: 100% 50%;
+    animation: whiskerTwitch 4s infinite 0.2s;
+}
+
+.left-whisker3 {
+    top: 90px;
+    left: 5px;
+    transform: rotate(-10deg) scaleX(-1);
+    transform-origin: 100% 50%;
+    animation: whiskerTwitch 4s infinite 0.4s;
+}
+
+.right-whisker1 {
+    top: 70px;
+    right: 5px;
+    transform: rotate(-10deg) scaleX(-1);
+    transform-origin: 0% 50%;
+    animation: whiskerTwitch 4s infinite 0.1s;
+}
+
+.right-whisker2 {
+    top: 80px;
+    right: 5px;
+    transform: scaleX(-1);
+    transform-origin: 0% 50%;
+    animation: whiskerTwitch 4s infinite 0.3s;
+}
+
+.right-whisker3 {
+    top: 90px;
+    right: 5px;
+    transform: rotate(10deg) scaleX(-1);
+    transform-origin: 0% 50%;
+    animation: whiskerTwitch 4s infinite 0.5s;
+}
+
+.blush {
+    position: absolute;
+    width: 15px;
+    height: 10px;
+    background-color: rgba(255, 192, 203, 0.5); /* Semi-transparent blush */
+    border-radius: 50%;
+    top: 70px;
+}
+
+.left-blush {
+    left: 15px;
+}
+
+.right-blush {
+    right: 15px;
+}
+
+.cat-body {
+    position: relative;
+    width: 110px;
+    height: 60px;
+    background-color: #f8f8f8; /* Softer grey body */
+    border-radius: 40% 40% 30% 30%;
+    top: -12px;
+    z-index: 0;
+}
+
+.paw {
+    position: absolute;
+    width: 20px;
+    height: 15px;
+    background-color: #f4c4d4; /* Softer pink paws */
+    border-radius: 50% 50% 20% 20%;
+    bottom: -5px;
+    animation: pawMove 2s infinite; /* Paw animation */
+}
+
+.left-paw {
+    left: 15px;
+}
+
+.right-paw {
+    right: 15px;
+}
+
+.tail {
+    position: absolute;
+    width: 20px;
+    height: 70px; /* Longer tail */
+    background-color: #f8f8f8;
+    border-radius: 50% 90% 0 0; /* More curved shape */
+    bottom: 8px; /* Adjusted position */
+    left: -18px; /* Adjusted position */
+    transform-origin: 50% 100%;
+    animation: tailWag 2s infinite ease-in-out;
+}
+
+.text {
+    position: absolute;
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Kawaii-style font */
+    font-size: 72px; /* 3x larger text */
+    font-weight: bold; /* Make it bold */
+    color: #f4c4d4; /* Soft pink text */
+    bottom: 10px; /* Moved to just above the bottom */
+    left: 50%;
+    transform: translateX(-50%);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Adjusted text shadow */
+    z-index: 2;
+}
+
+/* Animations */
+@keyframes blink {
+    0%, 90%, 100% {
+        transform: scaleY(1) translateY(0);
+    }
+    95% {
+        transform: scaleY(0.1) translateY(2px); /* Slight vertical shift */
+    }
+}
+
+@keyframes wiggleLeftEar {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+    50% {
+        transform: rotate(-12deg);
+    }
+}
+
+@keyframes wiggleRightEar {
+    0%, 100% {
+        transform: rotate(5deg);
+    }
+    50% {
+        transform: rotate(12deg);
+    }
+}
+
+@keyframes whiskerTwitch {
+  0%, 100% {
+    transform: translateX(0px) rotate(var(--initial-rotation));
+  }
+  50% {
+    transform: translateX(2px) rotate(calc(var(--initial-rotation) + 5deg));
+  }
+}
+
+.left-whisker1 { --initial-rotation: 10deg; }
+.left-whisker2 { --initial-rotation: 0deg; }
+.left-whisker3 { --initial-rotation: -10deg; }
+
+.right-whisker1 { --initial-rotation: -10deg; }
+.right-whisker2 { --initial-rotation: 0deg; }
+.right-whisker3 { --initial-rotation: 10deg; }
+
+@keyframes bob {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes mouthMove {
+    0%, 45%, 55%, 100% {
+        transform: scaleY(1) translateY(0);
+    }
+    50% {
+        transform: scaleY(0.8) translateY(1px);
+    }
+}
+
+@keyframes tailWag {
+    0%, 100% {
+        transform: rotate(-25deg) translateX(0px);
+    }
+    50% {
+        transform: rotate(25deg) translateX(8px);
+    }
+}
+
+@keyframes pawMove {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2px);
+    }
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.9;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(0.6);
+    }
+}
