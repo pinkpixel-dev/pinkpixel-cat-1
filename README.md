@@ -1,6 +1,6 @@
 # Kawaii Cat Loading Screen
 
-[![Screenshot](https://res.cloudinary.com/dmy2gjhay/image/upload/v1739068811/Screenshot_from_2025-02-08_21-33-09_gpfden.png)](https://res.cloudinary.com/dmy2gjhay/image/upload/v1739068811/Screenshot_from_2025-02-08_21-33-09_gpfden.png)
+[![Screenshot](https://i.imgur.com/NiFz4nx.png)](https://imgur.com/a/NiFz4nx)
 
 ## Project Overview
 

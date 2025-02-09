@@ -4,23 +4,23 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: #f5e8f0; /* Softer pink background */
-    overflow: hidden; /* Prevent scrollbars */
+    background-color: #f5e8f0;
+    overflow: hidden;
 }
 
 .animation-container {
-  position: relative; /* Important for absolute positioning of children */
-  width: 300px; /* Adjust as needed */
-  height: 300px; /* Adjust as needed, should be tall enough for cat + text */
+  position: relative;
+  width: 300px;
+  height: 300px;
 }
 
 .cat-face {
     position: relative;
     width: 150px;
     height: 130px;
-    background-color: #f8f8f8; /* Softer grey for the face */
+    background-color: #f8f8f8;
     border-radius: 50%;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); /* Softer shadow */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
     animation: bob 3s infinite ease-in-out;
     z-index: 1;
 }
@@ -31,18 +31,18 @@ body {
     height: 0;
     border-left: 25px solid transparent;
     border-right: 25px solid transparent;
-    border-bottom: 40px solid #f8f8f8; /* Bigger ears */
+    border-bottom: 40px solid #f8f8f8;
 }
 
 .left-ear {
-    top: -22px; /* Moved down slightly */
+    top: -22px;
     left: 15px;
     transform-origin: 0% 100%;
     animation: wiggleLeftEar 2s infinite;
 }
 
 .right-ear {
-    top: -22px; /* Moved down slightly */
+    top: -22px;
     right: 15px;
     transform-origin: 100% 100%;
     animation: wiggleRightEar 2s infinite;
@@ -54,7 +54,7 @@ body {
     height: 0;
     border-left: 15px solid transparent;
     border-right: 15px solid transparent;
-    border-bottom: 25px solid #f4c4d4; /* Softer pink inner ear */
+    border-bottom: 25px solid #f4c4d4;
     top: 10px;
     left: 50%;
     transform: translateX(-50%);
@@ -64,8 +64,8 @@ body {
     position: absolute;
     width: 30px;
     height: 30px;
-    background-color: #fff; /* White eyes */
-    border-radius: 50% 50% 40% 40%; /* Slightly more oval */
+    background-color: #fff;
+    border-radius: 50% 50% 40% 40%;
     top: 40px;
 }
 
@@ -83,7 +83,7 @@ body {
     position: absolute;
     width: 12px;
     height: 12px;
-    background-color: #333; /* Black pupils */
+    background-color: #333;
     border-radius: 50%;
     top: 50%;
     left: 50%;
@@ -92,9 +92,9 @@ body {
 
 .highlight {
     position: absolute;
-    width: 6px; /* Larger highlight */
+    width: 6px;
     height: 6px;
-    background-color: rgba(255, 255, 255, 0.9); /* Brighter highlight */
+    background-color: rgba(255, 255, 255, 0.9);
     border-radius: 50%;
     top: 2px;
     left: 2px;
@@ -105,7 +105,7 @@ body {
     position: absolute;
     width: 15px;
     height: 10px;
-    background-color: #f4c4d4; /* Softer pink nose */
+    background-color: #f4c4d4;
     border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
     top: 65px;
     left: 50%;
@@ -126,19 +126,19 @@ body {
     position: absolute;
     width: 25px;
     height: 15px;
-    border-bottom: 3px solid #f4c4d4; /* Softer pink mouth */
+    border-bottom: 3px solid #f4c4d4;
     border-radius: 0 0 50% 50%;
     top: 75px;
     left: 50%;
     transform: translateX(-50%);
-    animation: mouthMove 3s infinite; /* Refined animation */
+    animation: mouthMove 3s infinite;
 }
 
 .whisker {
     position: absolute;
     width: 25px;
     height: 2px;
-    background-color: #b0b0b0; /* Softer grey whiskers */
+    background-color: #b0b0b0;
 }
 
 .left-whisker1 {
@@ -193,7 +193,7 @@ body {
     position: absolute;
     width: 15px;
     height: 10px;
-    background-color: rgba(255, 192, 203, 0.5); /* Semi-transparent blush */
+    background-color: rgba(255, 192, 203, 0.5);
     border-radius: 50%;
     top: 70px;
 }
@@ -210,7 +210,7 @@ body {
     position: relative;
     width: 110px;
     height: 60px;
-    background-color: #f8f8f8; /* Softer grey body */
+    background-color: #f8f8f8;
     border-radius: 40% 40% 30% 30%;
     top: -12px;
     z-index: 0;
@@ -220,10 +220,10 @@ body {
     position: absolute;
     width: 20px;
     height: 15px;
-    background-color: #f4c4d4; /* Softer pink paws */
+    background-color: #f4c4d4;
     border-radius: 50% 50% 20% 20%;
     bottom: -5px;
-    animation: pawMove 2s infinite; /* Paw animation */
+    animation: pawMove 2s infinite;
 }
 
 .left-paw {
@@ -237,11 +237,11 @@ body {
 .tail {
     position: absolute;
     width: 20px;
-    height: 70px; /* Longer tail */
+    height: 70px;
     background-color: #f8f8f8;
-    border-radius: 50% 90% 0 0; /* More curved shape */
-    bottom: 8px; /* Adjusted position */
-    left: -18px; /* Adjusted position */
+    border-radius: 50% 90% 0 0;
+    bottom: 8px;
+    left: -18px;
     transform-origin: 50% 100%;
     animation: tailWag 2s infinite ease-in-out;
 }
@@ -251,21 +251,48 @@ body {
   font-family: 'Gluton', sans-serif;
   font-size: 96px;
   font-weight: bold;
-  color: #f4c4d4;
-  bottom: 43px; /* Fixed value, relative to .animation-container */
+  bottom: 43px;
   left: 50%;
   transform: translateX(-50%) scale(1.1);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
   z-index: 2;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2); /* Drop shadow */
+}
+
+.text::before {
+  content: 'pinkpixel.dev';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #ffb6c1, #ffc0cb, #ffffff, #ffb6c1, #ff6961);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient 5s ease infinite;
+}
+
+.text::after {
+  content: 'pinkpixel.dev';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(255, 182, 193, 0.8), 0 0 25px rgba(255, 182, 193, 0.6), 0 0 35px rgba(255, 182, 193, 0.4); /* Glowing effect */
+  animation: glow 5s ease infinite;
 }
 
 /* Animations */
+
 @keyframes blink {
     0%, 90%, 100% {
         transform: scaleY(1) translateY(0);
     }
     95% {
-        transform: scaleY(0.1) translateY(2px); /* Slight vertical shift */
+        transform: scaleY(0.1) translateY(2px);
     }
 }
 
@@ -349,4 +376,25 @@ body {
         opacity: 0.4;
         transform: scale(0.6);
     }
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes glow {
+  0%, 100% {
+    filter: blur(2px);
+  }
+  50% {
+    filter: blur(4px);
+  }
 }
